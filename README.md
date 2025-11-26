@@ -4,6 +4,13 @@
 
 > **💡 Tip:** For Sanity Studio v3, please use version 1.7.0 of this plugin.
 
+## Requirements
+
+- **Node.js 18+**
+- **Sanity Studio v4**
+- **React 18 or 19**
+- **styled-components 5 or 6**
+
 ![sanity-plugin-page-tree-studio](https://github.com/Q42/sanity-plugin-page-tree/assets/15087372/45ba349c-13f5-482d-8490-44183b7b448d)
 
 ## Why?

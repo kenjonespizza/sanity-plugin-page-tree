@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { PropsWithChildren } from 'react';
 import { usePageTree } from '../hooks/use-page-tree.ts';
 

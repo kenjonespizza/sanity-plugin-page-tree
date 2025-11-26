@@ -5,11 +5,13 @@ type ContentPageProps = {
   page: ContentPageType;
 };
 
-export const ContentPage = ({ page }: ContentPageProps) => {
+const ContentPage = ({ page }: ContentPageProps) => {
   return (
     <div>
-      <h1>{page.title}</h1>
+      <h1 className="text-2xl font-bold">{page.title}</h1>
       <PortableText value={page.content} />
     </div>
   );
 };
+
+export default ContentPage;

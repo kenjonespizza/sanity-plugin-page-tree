@@ -2,8 +2,8 @@ import type { PortableTextBlock } from '@sanity/types';
 
 export type HomePage = {
     title: string;
-    introText: string;
-    link: {
+    introText?: string;
+    link?: {
       title: string;
       page: {_ref : string, _type: 'reference'};
     }

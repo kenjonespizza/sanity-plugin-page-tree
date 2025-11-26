@@ -14,7 +14,9 @@ export const HomePage = ({ pageId }: HomePageProps) => {
 
   useEffect(() => {
     const fetchHomePage = async () => {
-      const homePage = await sanityClient.fetch<HomePageType>(`*[_id == $id][0]{title, link}`, { id: pageId });
+      const homePage = await sanityClient.fetch<HomePageType>(`*[_id == $id][0]{title, link, introText}`, {
+        id: pageId,
+      });
       setPage(homePage);
       setIsLoading(false);
     };
@@ -33,8 +35,8 @@ export const HomePage = ({ pageId }: HomePageProps) => {
   return (
     <div>
       <h1>{page.title}</h1>
-      <p>{page.introText}</p>
-      <PageLink link={page.link.page}>{page.link.title}</PageLink>
+      {page.introText && <p>{page.introText}</p>}
+      {page.link && <PageLink link={page.link.page}>{page.link.title}</PageLink>}
     </div>
   );
 };

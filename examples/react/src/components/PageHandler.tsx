@@ -1,4 +1,4 @@
-import { useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router';
 import { HomePage } from '../pages/HomePage.tsx';
 import { ContentPage } from '../pages/ContentPage.tsx';
 import { NotFound } from '../pages/NotFound.tsx';
