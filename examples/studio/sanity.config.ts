@@ -21,8 +21,7 @@ export default defineConfig({
               .child(
                 createPageTreeDocumentList(S, {
                   config: pageTreeConfig,
-                  extendDocumentList: builder =>
-                    builder.id('pages').title('Pages')
+                  extendDocumentList: builder => builder.id('pages').title('Pages'),
                 }),
               ),
           ]),

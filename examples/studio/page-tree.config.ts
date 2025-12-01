@@ -4,5 +4,5 @@ export const pageTreeConfig: PageTreeConfig = {
   rootSchemaType: 'homePage',
   pageSchemaTypes: ['homePage', 'contentPage'],
   titleFieldName: 'title',
-  baseUrl: 'https://q42.nl'
+  baseUrl: 'https://q42.nl',
 };

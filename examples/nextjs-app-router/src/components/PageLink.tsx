@@ -15,12 +15,7 @@ const PageLink = async ({ children, link }: PropsWithChildren<PageLinkProps>) =>
     return <>{children}</>;
   }
 
-  return (
-    <Link href={path}>
-      {children}
-    </Link>
-  )
-}
-
+  return <Link href={path}>{children}</Link>;
+};
 
 export default PageLink;

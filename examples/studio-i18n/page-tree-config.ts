@@ -7,5 +7,5 @@ export const pageTreeConfig: PageTreeConfig = {
   documentInternationalization: {
     supportedLanguages: ['nl', 'en', 'fr'],
     documentLanguageShouldMatchParent: true,
-  }
+  },
 };

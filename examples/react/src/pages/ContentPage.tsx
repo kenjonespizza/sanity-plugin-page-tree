@@ -32,8 +32,8 @@ export const ContentPage = ({ pageId }: ContentPageProps) => {
 
   return (
     <div>
-      <h1>{page.title}</h1>
-      <PortableText value={page.content} />
+      {page.title && <h1>{page.title}</h1>}
+      {page.content && <PortableText value={page.content} />}
     </div>
   );
 };
